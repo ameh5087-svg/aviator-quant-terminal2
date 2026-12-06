@@ -1,1 +1,1 @@
-# aviator-quant-terminal2
+# aviator-quant-mobile
